@@ -1,0 +1,11 @@
+video,person,true,pred,conf,windows,dropped,window_acc
+wave_p1_1,p1,wave,hands_up,0.666,17,0,0.0
+wave_p1_2,p1,wave,jump,0.813,19,0,0.0
+clap_p1_1,p1,clap,jump,0.943,12,0,0.0
+clap_p1_2,p1,clap,jump,0.998,23,0,0.0
+jump_p1_1,p1,jump,idle,0.807,10,0,0.0
+jump_p1_2,p1,jump,wave,0.626,14,0,0.214
+hands_up_p1_1,p1,hands_up,hands_up,0.469,18,0,0.389
+hands_up_p1_2,p1,hands_up,jump,0.741,16,0,0.0
+idle_p1_1,p1,idle,wave,0.578,10,0,0.0
+idle_p1_2,p1,idle,jump,0.683,12,0,0.0

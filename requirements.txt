@@ -1,0 +1,9 @@
+# Python 3.10
+mediapipe==0.10.21        # p1 only (BlazePose 3D keypoints)
+opencv-python==4.11.0.86
+pytubefix                 # p1 only (YouTube download)
+numpy<2                   # mediapipe 0.10.21 needs numpy 1.x
+pandas
+torch>=2.2
+scikit-learn
+matplotlib

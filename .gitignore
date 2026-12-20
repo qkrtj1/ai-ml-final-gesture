@@ -1,0 +1,15 @@
+# videos are not uploaded (course rule): keypoints only
+data/raw_videos/
+data/test_videos/
+results/demo/
+*.mp4
+*.mov
+*.MOV
+*.m4v
+__pycache__/
+.DS_Store
+
+# local leftovers
+_to_delete/
+_code.tgz
+data/raw_keypoints/__init__.py

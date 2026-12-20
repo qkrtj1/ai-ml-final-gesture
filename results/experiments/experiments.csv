@@ -1,0 +1,8 @@
+id,change,input,model,params,train_acc,val_acc,val_acc_min,val_acc_max,val_video_acc,recall_wave,recall_clap,recall_jump,recall_hands_up,recall_idle
+E0,baseline MLP (raw 30x99),30x99,mlp,388869,0.954,0.602,0.48,0.706,0.6,0.042,0.726,0.805,0.718,0.396
+E1,+ normalize by torso length,30x99,mlp,388869,0.959,0.637,0.532,0.706,0.68,0.034,0.877,0.801,0.819,0.358
+E2,E1 + 5-frame smoothing,30x99,mlp,388869,0.948,0.596,0.465,0.706,0.56,0.042,0.726,0.839,0.678,0.33
+E3,E1 + velocity (30x198),30x198,mlp,769029,0.86,0.537,0.457,0.615,0.68,0.042,0.962,0.521,0.497,0.726
+E4,E1 + mirror augmentation,30x99,mlp,388869,0.974,0.659,0.496,0.963,0.64,0.387,0.962,0.782,0.638,0.274
+E5,E4 + rule-based window cleaning,30x99,mlp,388869,0.957,0.635,0.522,0.853,0.68,0.277,0.943,0.762,0.53,0.434
+E6,"E4 input, 1D-CNN",30x99,cnn,52613,0.98,0.663,0.512,0.945,0.6,0.269,0.877,0.877,0.711,0.198
